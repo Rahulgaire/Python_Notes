@@ -1,0 +1,11 @@
+num=[11,99,78.34,12.0];
+minimum=[1.13,2,5,"book",100,"hi"];
+emptylist=[];
+print(num);
+print(num[0]);
+print(num[1]);
+print(num[2]);
+print(minimum);
+print(minimum[3]);
+print(minimum[5]);
+print(emptylist);

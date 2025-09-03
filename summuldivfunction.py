@@ -1,0 +1,9 @@
+def add(a,b):
+    return a+b;
+def mul(a,b):
+    return a*b;
+def div(a,b):
+    return a/b;
+print("Sum =",add(5,4));
+print("Multiply =",mul(5,4));
+print("Division =",div(4,2));

@@ -1,0 +1,15 @@
+s1=90;
+s2=70;
+s3=50;
+sum=s1+s2+s3;
+roll=37;
+cl=10;
+section='A';
+fee=500;
+print("\tResult Card");
+print("Rollno=",roll ,"\t\tClass=",cl);
+print("\nSection=",section ,"\t\tFee=",fee);
+print("\n\tMarks in Scinece = ",s1);
+print("\n\tMarks in Maths = ",s2);
+print("\n\tMarks in Computer = ",s3);
+print("\n\tTotal=",sum);

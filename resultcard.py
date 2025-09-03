@@ -1,0 +1,7 @@
+print("\tResult Card")
+print("Rollno=37\t\tClass=10")
+print("\nSection=A\t\tFee=500")
+print("\n\tMarks in SCinece = 90")
+print("\n\tMarks in Maths = 70")
+print("\n\tMarks in Computer = 50")
+print("\n\tTotal=",90+70+50)
